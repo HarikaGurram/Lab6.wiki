@@ -36,7 +36,7 @@ the above code is used to display customer details like id , name and email.
 
 ![](https://github.com/HarikaGurram/Lab6/blob/master/13.PNG)
 
-The above code is used to update the customer details with reference to customer ID
+The above code is used to update the customer details.
 
 ![](https://github.com/HarikaGurram/Lab6/blob/master/6.png) 
 
