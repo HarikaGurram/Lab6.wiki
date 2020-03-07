@@ -34,6 +34,10 @@ The above code is used to remove the customer with given customer ID, first it f
 
 the above code is used to display customer details like id , name and email.
 
+![](https://github.com/HarikaGurram/Lab6/blob/master/13.PNG)
+
+The above code is used to update the customer details with reference to customer ID
+
 ![](https://github.com/HarikaGurram/Lab6/blob/master/6.png) 
 
 In the above code we use Yargs, which helps to build interactive command line tools, by parsing arguments and generating an elegant user interface.
@@ -67,7 +71,12 @@ The above command is used to remove customer with id 2
 
 ![](https://github.com/HarikaGurram/Lab6/blob/master/12.png)
  
-The above is list up the customers after removing customer with Id 2.
+The above code list up the customers after removing customer with Id 2.
+
+![](https://github.com/HarikaGurram/Lab6/blob/master/14.jpg)
+
+The above command is used to update the customer details.
+
 
 
 
