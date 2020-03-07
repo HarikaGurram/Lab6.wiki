@@ -1,12 +1,17 @@
 Question: 
+
 Create methods for adding a new customer, listing all the customers, updating a customer and deleting a customer.•Perform the exercise using Yargs Module.
-Approach
+
+Approach :
 Created methods to add, list, update and delete a customer.
-Input 
+
+Input :
 Add, List, Update and Remove commands.
-Output
+
+Output :
 Performs addition of customers, listing up customers available, removing the customers and updating the existing customers.
-Code Explanation
+
+Code Explanation :
 
 ![]( https://github.com/HarikaGurram/Lab6/blob/master/1.png)
  
