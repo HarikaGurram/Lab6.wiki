@@ -71,7 +71,7 @@ The above command is used to remove customer with id 2
 
 ![](https://github.com/HarikaGurram/Lab6/blob/master/12.png)
  
-The above code list up the customers after removing customer with Id 2.
+The above command list up the customers after removing customer with Id 2.
 
 ![](https://github.com/HarikaGurram/Lab6/blob/master/14.jpg)
 
